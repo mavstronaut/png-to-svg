@@ -1,0 +1,47 @@
+{
+  "name": "png2svg",
+  "version": "1.1.0",
+  "description": "Convert monochrome PNG icons to clean currentColor SVGs and typed React (TSX) components",
+  "type": "module",
+  "bin": {
+    "png2svg": "./bin/png2svg"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepare": "tsc",
+    "test": "tsc && node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "png",
+    "svg",
+    "potrace",
+    "icons",
+    "react",
+    "tsx",
+    "tailwind",
+    "cli"
+  ],
+  "author": "Maverick Barona (https://github.com/mavstronaut)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mavstronaut/png-to-svg.git"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^5.9.3"
+  }
+}
